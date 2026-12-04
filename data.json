@@ -1,23 +1,8 @@
 {
-  "updatedAt": "2026-12-04T00:55:06.877Z",
+  "updatedAt": "2026-12-04T13:30:27.134Z",
   "timezone": "America/Bogota",
   "moneda": "COP",
   "dias": [
-    {
-      "fecha": "2026-11-04",
-      "ventas": 0,
-      "pedidos": 0,
-      "ticketPromedio": 0,
-      "carritosAbandonados": 0,
-      "productoTop": null,
-      "embudo": {
-        "visitas": 22,
-        "vioProducto": 18,
-        "agregoCarrito": 0,
-        "iniciarCheckout": 0,
-        "compras": 0
-      }
-    },
     {
       "fecha": "2026-11-05",
       "ventas": 0,
@@ -452,8 +437,23 @@
       "carritosAbandonados": 0,
       "productoTop": null,
       "embudo": {
-        "visitas": 6,
-        "vioProducto": 6,
+        "visitas": 10,
+        "vioProducto": 10,
+        "agregoCarrito": 0,
+        "iniciarCheckout": 0,
+        "compras": 0
+      }
+    },
+    {
+      "fecha": "2026-12-04",
+      "ventas": 0,
+      "pedidos": 0,
+      "ticketPromedio": 0,
+      "carritosAbandonados": 0,
+      "productoTop": null,
+      "embudo": {
+        "visitas": 0,
+        "vioProducto": 0,
         "agregoCarrito": 0,
         "iniciarCheckout": 0,
         "compras": 0
@@ -476,19 +476,11 @@
       "estadoPago": "Pagado",
       "estadoEnvio": "Sin enviar",
       "fecha": "2026-11-13T22:10:43-05:00"
-    },
-    {
-      "numero": "#1015",
-      "cliente": "Paola Sandoval",
-      "total": 98000,
-      "estadoPago": "Pagado",
-      "estadoEnvio": "Sin enviar",
-      "fecha": "2026-11-03T11:26:28-05:00"
     }
   ],
-  "ga4UpdatedAt": "2026-12-04T00:55:07.847Z",
+  "ga4UpdatedAt": "2026-12-04T13:30:29.933Z",
   "resenas": {
-    "updatedAt": "2026-12-04T00:56:09.579Z",
+    "updatedAt": "2026-12-04T13:31:32.329Z",
     "items": [
       {
         "uuid": "67b45591-020e-485d-a4d9-436f8e056254",
