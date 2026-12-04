@@ -1,26 +1,8 @@
 {
-  "updatedAt": "2026-12-02T23:59:31.111Z",
+  "updatedAt": "2026-12-04T00:55:06.877Z",
   "timezone": "America/Bogota",
   "moneda": "COP",
   "dias": [
-    {
-      "fecha": "2026-11-03",
-      "ventas": 98000,
-      "pedidos": 1,
-      "ticketPromedio": 98000,
-      "carritosAbandonados": 0,
-      "productoTop": {
-        "titulo": "Combo Rutina Cara Limpia Bloomshell",
-        "cantidad": 1
-      },
-      "embudo": {
-        "visitas": 7,
-        "vioProducto": 8,
-        "agregoCarrito": 0,
-        "iniciarCheckout": 2,
-        "compras": 1
-      }
-    },
     {
       "fecha": "2026-11-04",
       "ventas": 0,
@@ -455,8 +437,23 @@
       "carritosAbandonados": 0,
       "productoTop": null,
       "embudo": {
-        "visitas": 2,
-        "vioProducto": 4,
+        "visitas": 6,
+        "vioProducto": 8,
+        "agregoCarrito": 2,
+        "iniciarCheckout": 2,
+        "compras": 0
+      }
+    },
+    {
+      "fecha": "2026-12-03",
+      "ventas": 0,
+      "pedidos": 0,
+      "ticketPromedio": 0,
+      "carritosAbandonados": 0,
+      "productoTop": null,
+      "embudo": {
+        "visitas": 6,
+        "vioProducto": 6,
         "agregoCarrito": 0,
         "iniciarCheckout": 0,
         "compras": 0
@@ -489,9 +486,9 @@
       "fecha": "2026-11-03T11:26:28-05:00"
     }
   ],
-  "ga4UpdatedAt": "2026-12-02T23:59:32.143Z",
+  "ga4UpdatedAt": "2026-12-04T00:55:07.847Z",
   "resenas": {
-    "updatedAt": "2026-12-03T00:00:33.791Z",
+    "updatedAt": "2026-12-04T00:56:09.579Z",
     "items": [
       {
         "uuid": "67b45591-020e-485d-a4d9-436f8e056254",
