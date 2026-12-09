@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T16:19:21.306Z",
+  "updatedAt": "2026-12-09T02:18:32.839Z",
   "timezone": "America/Bogota",
   "moneda": "COP",
   "dias": [
@@ -452,8 +452,8 @@
       "carritosAbandonados": 0,
       "productoTop": null,
       "embudo": {
-        "visitas": 2,
-        "vioProducto": 2,
+        "visitas": 4,
+        "vioProducto": 6,
         "agregoCarrito": 0,
         "iniciarCheckout": 0,
         "compras": 0
@@ -478,9 +478,9 @@
       "fecha": "2026-11-13T22:10:43-05:00"
     }
   ],
-  "ga4UpdatedAt": "2026-12-08T16:19:22.396Z",
+  "ga4UpdatedAt": "2026-12-09T02:18:34.000Z",
   "resenas": {
-    "updatedAt": "2026-12-08T16:20:24.363Z",
+    "updatedAt": "2026-12-09T02:19:34.971Z",
     "items": [
       {
         "uuid": "67b45591-020e-485d-a4d9-436f8e056254",
