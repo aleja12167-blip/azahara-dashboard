@@ -1,26 +1,8 @@
 {
-  "updatedAt": "2026-12-12T23:46:00.974Z",
+  "updatedAt": "2026-12-13T12:11:48.999Z",
   "timezone": "America/Bogota",
   "moneda": "COP",
   "dias": [
-    {
-      "fecha": "2026-11-13",
-      "ventas": 61000,
-      "pedidos": 1,
-      "ticketPromedio": 61000,
-      "carritosAbandonados": 0,
-      "productoTop": {
-        "titulo": "Brocha Pink Brush Rubor y Contorno Alma Beauty",
-        "cantidad": 1
-      },
-      "embudo": {
-        "visitas": 12,
-        "vioProducto": 19,
-        "agregoCarrito": 2,
-        "iniciarCheckout": 2,
-        "compras": 0
-      }
-    },
     {
       "fecha": "2026-11-14",
       "ventas": 0,
@@ -452,8 +434,23 @@
       "carritosAbandonados": 0,
       "productoTop": null,
       "embudo": {
-        "visitas": 4,
-        "vioProducto": 4,
+        "visitas": 6,
+        "vioProducto": 10,
+        "agregoCarrito": 0,
+        "iniciarCheckout": 0,
+        "compras": 0
+      }
+    },
+    {
+      "fecha": "2026-12-13",
+      "ventas": 0,
+      "pedidos": 0,
+      "ticketPromedio": 0,
+      "carritosAbandonados": 0,
+      "productoTop": null,
+      "embudo": {
+        "visitas": 3,
+        "vioProducto": 1,
         "agregoCarrito": 0,
         "iniciarCheckout": 0,
         "compras": 0
@@ -478,9 +475,9 @@
       "fecha": "2026-11-13T22:10:43-05:00"
     }
   ],
-  "ga4UpdatedAt": "2026-12-12T23:46:01.785Z",
+  "ga4UpdatedAt": "2026-12-13T12:11:50.271Z",
   "resenas": {
-    "updatedAt": "2026-12-12T23:47:05.055Z",
+    "updatedAt": "2026-12-13T12:12:55.278Z",
     "items": [
       {
         "uuid": "67b45591-020e-485d-a4d9-436f8e056254",
