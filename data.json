@@ -1,23 +1,8 @@
 {
-  "updatedAt": "2026-12-14T04:10:13.873Z",
+  "updatedAt": "2026-12-14T22:01:42.119Z",
   "timezone": "America/Bogota",
   "moneda": "COP",
   "dias": [
-    {
-      "fecha": "2026-11-14",
-      "ventas": 0,
-      "pedidos": 0,
-      "ticketPromedio": 0,
-      "carritosAbandonados": 0,
-      "productoTop": null,
-      "embudo": {
-        "visitas": 5,
-        "vioProducto": 6,
-        "agregoCarrito": 0,
-        "iniciarCheckout": 0,
-        "compras": 0
-      }
-    },
     {
       "fecha": "2026-11-15",
       "ventas": 0,
@@ -455,6 +440,21 @@
         "iniciarCheckout": 0,
         "compras": 0
       }
+    },
+    {
+      "fecha": "2026-12-14",
+      "ventas": 0,
+      "pedidos": 0,
+      "ticketPromedio": 0,
+      "carritosAbandonados": 0,
+      "productoTop": null,
+      "embudo": {
+        "visitas": 11,
+        "vioProducto": 14,
+        "agregoCarrito": 0,
+        "iniciarCheckout": 0,
+        "compras": 0
+      }
     }
   ],
   "pedidosRecientes": [
@@ -465,19 +465,11 @@
       "estadoPago": "Pagado",
       "estadoEnvio": "Enviado",
       "fecha": "2026-11-16T16:29:14-05:00"
-    },
-    {
-      "numero": "#1016",
-      "cliente": "Olga Biviana Bedoya Rua",
-      "total": 61000,
-      "estadoPago": "Pagado",
-      "estadoEnvio": "Enviado",
-      "fecha": "2026-11-13T22:10:43-05:00"
     }
   ],
-  "ga4UpdatedAt": "2026-12-14T04:10:14.899Z",
+  "ga4UpdatedAt": "2026-12-14T22:01:43.368Z",
   "resenas": {
-    "updatedAt": "2026-12-14T04:11:20.244Z",
+    "updatedAt": "2026-12-14T22:02:47.414Z",
     "items": [
       {
         "uuid": "67b45591-020e-485d-a4d9-436f8e056254",
