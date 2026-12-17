@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T14:02:38.154Z",
+  "updatedAt": "2026-12-17T19:33:51.058Z",
   "timezone": "America/Bogota",
   "moneda": "COP",
   "dias": [
@@ -443,7 +443,7 @@
       "ventas": 0,
       "pedidos": 0,
       "ticketPromedio": 0,
-      "carritosAbandonados": 0,
+      "carritosAbandonados": 1,
       "productoTop": null,
       "embudo": {
         "visitas": 6,
@@ -455,9 +455,9 @@
     }
   ],
   "pedidosRecientes": [],
-  "ga4UpdatedAt": "2026-12-17T14:02:39.291Z",
+  "ga4UpdatedAt": "2026-12-17T19:33:52.057Z",
   "resenas": {
-    "updatedAt": "2026-12-17T14:03:42.515Z",
+    "updatedAt": "2026-12-17T19:34:57.742Z",
     "items": [
       {
         "uuid": "67b45591-020e-485d-a4d9-436f8e056254",
