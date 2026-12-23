@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T13:17:10.240Z",
+  "updatedAt": "2026-12-23T19:49:01.012Z",
   "timezone": "America/Bogota",
   "moneda": "COP",
   "dias": [
@@ -449,7 +449,7 @@
       "carritosAbandonados": 0,
       "productoTop": null,
       "embudo": {
-        "visitas": 0,
+        "visitas": 3,
         "vioProducto": 0,
         "agregoCarrito": 0,
         "iniciarCheckout": 0,
@@ -463,13 +463,13 @@
       "cliente": "alexander fernandez",
       "total": 53651,
       "estadoPago": "Pagado",
-      "estadoEnvio": "Sin enviar",
+      "estadoEnvio": "Enviado",
       "fecha": "2026-12-22T19:13:10-05:00"
     }
   ],
-  "ga4UpdatedAt": "2026-12-23T13:17:11.039Z",
+  "ga4UpdatedAt": "2026-12-23T19:49:02.354Z",
   "resenas": {
-    "updatedAt": "2026-12-23T13:18:15.021Z",
+    "updatedAt": "2026-12-23T19:50:05.648Z",
     "items": [
       {
         "uuid": "67b45591-020e-485d-a4d9-436f8e056254",
