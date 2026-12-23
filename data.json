@@ -1,23 +1,8 @@
 {
-  "updatedAt": "2026-12-22T23:42:18.329Z",
+  "updatedAt": "2026-12-23T05:11:58.997Z",
   "timezone": "America/Bogota",
   "moneda": "COP",
   "dias": [
-    {
-      "fecha": "2026-11-23",
-      "ventas": 0,
-      "pedidos": 0,
-      "ticketPromedio": 0,
-      "carritosAbandonados": 0,
-      "productoTop": null,
-      "embudo": {
-        "visitas": 3,
-        "vioProducto": 2,
-        "agregoCarrito": 0,
-        "iniciarCheckout": 0,
-        "compras": 0
-      }
-    },
     {
       "fecha": "2026-11-24",
       "ventas": 0,
@@ -440,24 +425,51 @@
     },
     {
       "fecha": "2026-12-22",
+      "ventas": 53651,
+      "pedidos": 1,
+      "ticketPromedio": 53651,
+      "carritosAbandonados": 1,
+      "productoTop": {
+        "titulo": "Jabón Facial Purificante Idunn",
+        "cantidad": 1
+      },
+      "embudo": {
+        "visitas": 10,
+        "vioProducto": 14,
+        "agregoCarrito": 2,
+        "iniciarCheckout": 4,
+        "compras": 0
+      }
+    },
+    {
+      "fecha": "2026-12-23",
       "ventas": 0,
       "pedidos": 0,
       "ticketPromedio": 0,
-      "carritosAbandonados": 1,
+      "carritosAbandonados": 0,
       "productoTop": null,
       "embudo": {
-        "visitas": 4,
-        "vioProducto": 6,
-        "agregoCarrito": 2,
-        "iniciarCheckout": 2,
+        "visitas": 0,
+        "vioProducto": 0,
+        "agregoCarrito": 0,
+        "iniciarCheckout": 0,
         "compras": 0
       }
     }
   ],
-  "pedidosRecientes": [],
-  "ga4UpdatedAt": "2026-12-22T23:42:19.284Z",
+  "pedidosRecientes": [
+    {
+      "numero": "#1018",
+      "cliente": "alexander fernandez",
+      "total": 53651,
+      "estadoPago": "Pagado",
+      "estadoEnvio": "Sin enviar",
+      "fecha": "2026-12-22T19:13:10-05:00"
+    }
+  ],
+  "ga4UpdatedAt": "2026-12-23T05:12:00.818Z",
   "resenas": {
-    "updatedAt": "2026-12-22T23:43:24.328Z",
+    "updatedAt": "2026-12-23T05:13:05.560Z",
     "items": [
       {
         "uuid": "67b45591-020e-485d-a4d9-436f8e056254",
