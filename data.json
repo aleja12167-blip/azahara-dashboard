@@ -1,23 +1,8 @@
 {
-  "updatedAt": "2026-12-26T04:59:01.048Z",
+  "updatedAt": "2026-12-26T11:34:30.216Z",
   "timezone": "America/Bogota",
   "moneda": "COP",
   "dias": [
-    {
-      "fecha": "2026-11-26",
-      "ventas": 0,
-      "pedidos": 0,
-      "ticketPromedio": 0,
-      "carritosAbandonados": 0,
-      "productoTop": null,
-      "embudo": {
-        "visitas": 16,
-        "vioProducto": 28,
-        "agregoCarrito": 6,
-        "iniciarCheckout": 4,
-        "compras": 0
-      }
-    },
     {
       "fecha": "2026-11-27",
       "ventas": 0,
@@ -455,6 +440,21 @@
         "iniciarCheckout": 0,
         "compras": 0
       }
+    },
+    {
+      "fecha": "2026-12-26",
+      "ventas": 0,
+      "pedidos": 0,
+      "ticketPromedio": 0,
+      "carritosAbandonados": 0,
+      "productoTop": null,
+      "embudo": {
+        "visitas": 2,
+        "vioProducto": 2,
+        "agregoCarrito": 0,
+        "iniciarCheckout": 0,
+        "compras": 0
+      }
     }
   ],
   "pedidosRecientes": [
@@ -467,9 +467,9 @@
       "fecha": "2026-12-22T19:13:10-05:00"
     }
   ],
-  "ga4UpdatedAt": "2026-12-26T04:59:02.239Z",
+  "ga4UpdatedAt": "2026-12-26T11:34:31.912Z",
   "resenas": {
-    "updatedAt": "2026-12-26T05:00:06.181Z",
+    "updatedAt": "2026-12-26T11:35:35.438Z",
     "items": [
       {
         "uuid": "67b45591-020e-485d-a4d9-436f8e056254",
